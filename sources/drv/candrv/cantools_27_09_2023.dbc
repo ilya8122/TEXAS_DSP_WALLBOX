@@ -1,0 +1,627 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: Colonnina Hmi Mqtt
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ Adc_Multplexor_Id M : 0|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ Adc1 m1 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc2 m2 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc3 m3 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc4 m4 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc5 m5 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc6 m6 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc7 m7 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ Adc8 m8 : 32|32@1- (1,0) [0|0] ""  Colonnina
+ SG_ relay_status : 8|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ enable_stop_resume : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ NewSignal_0029 : 24|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ byte9 m1 : 24|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ userstop_short_press m12 : 24|16@1+ (1,0) [0|5000] "msec"  Colonnina
+ SG_ userstop_verylong_press m12 : 40|16@1+ (1,0) [0|10000] "msec"  Colonnina
+ SG_ led_light_on_time m13 : 24|16@1+ (1,0) [0|10000] "msec"  Colonnina
+ SG_ led_light_off_time m13 : 40|16@1+ (1,0) [0|10000] "msec"  Colonnina
+ SG_ led_light_on_time_fast m14 : 24|16@1+ (1,0) [0|1000] "msec"  Colonnina
+ SG_ led_light_off_time_fast m14 : 40|16@1+ (1,0) [0|1000] "msec"  Colonnina
+ SG_ minimum_i_available_car m3 : 24|32@1- (1,0) [0|100] "Ampere"  Colonnina
+ SG_ max_temperature_on m4 : 24|32@1- (1,0) [0|150] "Celsius"  Colonnina
+ SG_ min_temperature_off m5 : 24|32@1- (1,0) [0|150] "Celsius"  Colonnina
+ SG_ min_voltage m6 : 24|32@1- (1,0) [0|500] "V"  Colonnina
+ SG_ max_voltage m7 : 24|32@1- (1,0) [0|500] "V"  Colonnina
+ SG_ pmeter_vehicle_baudrate m15 : 24|16@1+ (1,0) [0|115200] "baud"  Colonnina
+ SG_ pmeter_domestic_baudrate : 40|16@1+ (1,0) [0|115200] "baud"  Colonnina
+ SG_ NewSignal_0036 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ polling_period_telemetry m7 : 24|32@1- (1,0) [0|1000] "sec"  Colonnina
+ SG_ inverter_presence m2 : 56|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ short_circuit_current m2 : 24|32@1- (1,0) [0|100] "Ampere"  Colonnina
+ SG_ rfid_swipe_validity_timeout m5 : 24|32@1+ (1,0) [0|200000] "msec"  Colonnina
+ SG_ idbyte11 m3 : 32|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ re_idbyte11 m3 : 32|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ Async_from_DSP : 32|16@1+ (1,0) [0|0] ""  Mqtt
+
+BO_ 2147483904 Pwm_Voltage: 8 Colonnina
+ SG_ V_Pos_Pwm m0 : 32|32@1- (1,0) [0|12] "Volt"  Hmi,Colonnina
+ SG_ V_Neg_Pwm m1 : 32|32@1- (1,0) [0|12] "Volt"  Hmi,Colonnina
+ SG_ Pwm_Voltage_Id M : 0|8@1+ (1,0) [0|0] ""  Colonnina,Hmi
+ SG_ Pwm_Voltage_Id_Owner_Setter : 8|1@1+ (1,0) [0|0] ""  Hmi,Colonnina
+ SG_ Worst_Alarm_Id : 16|16@1+ (1,0) [0|0] ""  Hmi,Colonnina
+
+BO_ 2147483905 Command: 8 Hmi
+ SG_ insert_rfid_card : 0|1@1+ (1,0) [0|0] ""  Colonnina,Mqtt
+ SG_ standby : 1|1@1+ (1,0) [0|0] ""  Colonnina,Mqtt
+ SG_ restart : 2|1@1+ (1,0) [0|0] ""  Colonnina,Mqtt
+ SG_ swipe_rfid_card : 3|1@1+ (1,0) [0|0] ""  Colonnina,Mqtt
+ SG_ reset_alarms : 4|1@1+ (1,0) [0|0] ""  Colonnina,Mqtt
+ SG_ sn_letter : 32|8@1+ (1,0) [65|90] ""  Mqtt,Colonnina
+ SG_ sn : 40|16@1+ (1,0) [0|0] ""  Mqtt,Colonnina
+ SG_ sn_year : 56|8@1+ (1,0) [23|99] ""  Mqtt,Colonnina
+ SG_ language_set : 24|8@1+ (1,0) [0|0] ""  Mqtt,Colonnina
+
+BO_ 1 Finite_State_Machines: 8 Colonnina
+ SG_ leakage_fsm_status : 0|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ pwm_ctrl_status : 8|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ lock_engine_status_fsm : 16|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ relay_status_fsm : 24|8@1+ (1,0) [0|0] ""  Hmi
+
+BO_ 2 Voltage_Discrete_States: 8 Colonnina
+ SG_ state_3V : 0|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ state_0V : 1|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ state_6V : 2|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ state_9V : 3|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ state_12V : 4|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ state_Neg : 5|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ state_Invalid : 6|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ CMPB : 32|16@1+ (1,0) [0|100] "%"  Hmi,Mqtt
+ SG_ flag_recharge_enabled : 48|8@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_has_plug_lockengine : 8|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_phase_is_trifase : 9|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_has_rfid_reader : 10|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_enable_fixed_pw_inhibit_mid : 13|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_inverter_presence : 14|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_has_started_pwm_fsm : 15|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_simplified_pilot_mode : 16|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_old_board_type : 17|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_board_initial_collaudo : 18|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_has_domestic_powermeter : 12|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ flag_has_car_powermeter_mid : 11|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ wallbox_state : 56|8@1+ (1,0) [0|0] ""  Hmi,Mqtt
+
+BO_ 3 events_message: 4 Colonnina
+ SG_ Alarm_Id : 0|8@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ Alarm_Param : 8|8@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ Alarm_Severity : 16|8@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ Alarm_Action_Type : 24|8@1+ (1,0) [0|0] ""  Hmi,Mqtt
+
+BO_ 4 Other_States: 8 Colonnina
+ SG_ Led_Brightness : 0|32@1- (1,0) [0|0] ""  Hmi
+ SG_ Led_Color : 32|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ Led_Blinking : 40|8@1+ (1,0) [0|0] ""  Hmi
+
+BO_ 6 Power_Meter_1: 8 Colonnina
+ SG_ Power_Meter_Id M : 0|16@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+ SG_ Pm_Voltage m0 : 32|32@1- (1,0) [0|250] "V"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Voltage_Phase2 m7 : 32|32@1- (1,0) [0|250] "V"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Voltage_Phase3 m8 : 32|32@1- (1,0) [0|250] "V"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Current m1 : 32|32@1- (1,0) [0|50] "A"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Current_Phase2 m9 : 32|32@1- (1,0) [0|50] "A"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Current_Phase3 m10 : 32|32@1- (1,0) [0|50] "A"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Active_Power m2 : 32|32@1- (1,0) [0|6000] "W"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Active_Power_Phase2 m11 : 32|32@1- (1,0) [0|6000] "W"  Hmi,Colonnina,Mqtt
+ SG_ Pm_Active_Power_Phase3 m12 : 32|32@1- (1,0) [0|6000] "W"  Hmi,Colonnina,Mqtt
+ SG_ Power_Meter_Id_Owner : 16|1@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+
+BO_ 7 gpio: 8 Colonnina
+ SG_ gpio_pin : 0|8@1+ (1,0) [0|0] ""  Colonnina,Hmi,Mqtt
+ SG_ gpio_value : 8|8@1+ (1,0) [0|0] ""  Colonnina,Hmi,Mqtt
+ SG_ WallBoxType : 16|8@1+ (1,0) [0|0] ""  Mqtt,Hmi
+
+BO_ 9 Adc_Measures: 8 Colonnina
+ SG_ Adc_Id M : 0|8@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+ SG_ mains_rd_dsp m0 : 32|32@1- (1,0) [0|350] ""  Hmi,Colonnina,Mqtt
+ SG_ cable_capacity m1 : 32|32@1- (1,0) [0|12] ""  Hmi,Colonnina,Mqtt
+ SG_ v12_psu_sns m2 : 32|32@1- (1,0) [0|12] "V"  Hmi,Colonnina,Mqtt
+ SG_ lock_isense m3 : 32|32@1- (1,0) [0|12] "A"  Hmi,Colonnina,Mqtt
+ SG_ vnegpwm m6 : 32|32@1- (1,0) [0|12] "V"  Hmi,Colonnina,Mqtt
+ SG_ vpospwm m7 : 32|32@1- (1,0) [0|12] "V"  Hmi,Colonnina,Mqtt
+ SG_ out_acs_dsp m10 : 32|32@1- (1,0) [0|30] "A"  Hmi,Colonnina,Mqtt
+ SG_ temp_an_1 m11 : 32|32@1- (1,0) [0|100] "°C"  Hmi,Colonnina,Mqtt
+ SG_ out_acs_dsp_t m14 : 32|32@1- (1,0) [0|30] "A"  Hmi,Colonnina,Mqtt
+ SG_ out_acs_dsp_s m15 : 32|32@1- (1,0) [0|30] "A"  Hmi,Colonnina,Mqtt
+ SG_ wallboxPower m4 : 32|32@1- (1,0) [0|24000] "W"  Hmi,Colonnina,Mqtt
+ SG_ wallboxCurrentR m5 : 32|32@1- (1,0) [0|60] "A"  Hmi,Colonnina,Mqtt
+ SG_ wallboxCurrentS m8 : 32|32@1- (1,0) [0|60] "A"  Hmi,Colonnina,Mqtt
+ SG_ wallboxCurrentT m9 : 32|32@1- (1,0) [0|60] "A"  Hmi,Colonnina,Mqtt
+ SG_ adc_unused_12 m12 : 16|8@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+ SG_ adc_unused_13 m13 : 16|8@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+ SG_ Adc_Id_Owner_Setter : 8|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+
+BO_ 5 Feram_Tester: 8 Colonnina
+ SG_ Feram_Write_Count : 5|3@1+ (1,0) [0|0] ""  Hmi,Colonnina
+ SG_ Feram_Read_Count : 8|8@1+ (1,0) [0|0] ""  Hmi,Colonnina
+ SG_ Feram_Data : 16|48@1+ (1,0) [0|0] ""  Hmi,Colonnina
+ SG_ Feram_Index : 0|5@1+ (1,0) [0|0] ""  Hmi,Colonnina
+
+BO_ 8 kwp2000tx: 8 Hmi
+ SG_ Kwp2000_Tx_Address : 0|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ Kwp2000_Tx_Length : 8|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ Kwp2000_Tx_Service : 16|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ Wkp2000_Tx_Subfunction : 24|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ Kwp2000_Tx_Data : 39|32@0+ (1,0) [0|0] ""  Colonnina
+
+BO_ 11 kwp2000rx: 8 Colonnina
+ SG_ Kwp2000_Rx_Address : 0|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ Kwp2000_Rx_Length : 8|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ Kwp2000_Rx_Service : 16|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ Kwp2000_Rx_Subfunction : 24|8@1+ (1,0) [0|0] ""  Hmi
+ SG_ Kwp2000_Rx_Data : 39|32@0+ (1,0) [0|0] ""  Hmi
+
+BO_ 10 Power_Meter_2: 8 Colonnina
+ SG_ Power_Meter_Id_2 M : 0|16@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+ SG_ Power_Meter_Id_2_Owner : 16|1@1+ (1,0) [0|0] ""  Hmi,Colonnina,Mqtt
+ SG_ Pm2_Voltage m3 : 32|32@1- (1,0) [0|250] "V"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Voltage_Phase2 m13 : 32|32@1- (1,0) [0|250] "V"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Voltage_Phase3 m14 : 32|32@1- (1,0) [0|250] "V"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Current m4 : 32|32@1- (1,0) [0|50] "A"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Current_Phase2 m15 : 32|32@1- (1,0) [0|50] "A"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Current_Phase3 m16 : 32|32@1- (1,0) [0|50] "A"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Active_Power m5 : 32|32@1- (1,0) [0|6000] "W"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Active_Power_Phase2 m17 : 32|32@1- (1,0) [0|6000] "W"  Colonnina,Hmi,Mqtt
+ SG_ Pm2_Active_Power_Phase3 m18 : 32|32@1- (1,0) [0|6000] "W"  Colonnina,Hmi,Mqtt
+
+BO_ 16 Sun_Charger_msg: 8 Hmi
+ SG_ maxAvailablePower : 0|16@1+ (1,0) [0|0] ""  Colonnina
+
+BO_ 12 Test_Led_Colors: 8 Hmi
+ SG_ test_color_red : 0|16@1- (0.001,0) [0|0] ""  Colonnina
+ SG_ test_color_green : 16|16@1- (0.001,0) [0|0] ""  Colonnina
+ SG_ test_color_blue : 32|16@1- (0.001,0) [0|0] ""  Colonnina
+ SG_ test_color_brightness : 48|16@1+ (0.1,0) [0|0] ""  Colonnina
+
+BO_ 13 Power_Variables: 8 Colonnina
+ SG_ Power_Debug_Id_Owner : 16|1@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ Power_Debug_Id M : 0|16@1+ (1,0) [0|0] ""  Hmi,Mqtt
+ SG_ power_calculated_rpm m0 : 32|32@1- (1,0) [0|24000] "Watt"  Hmi,Mqtt
+ SG_ real_rated_power m1 : 32|32@1- (1,0) [0|24000] "Watt"  Hmi,Mqtt
+ SG_ power_domestic m2 : 32|32@1- (1,0) [0|24000] "Watt"  Hmi,Mqtt
+ SG_ available_current m3 : 32|32@1- (1,0) [0|50] "Ampere"  Hmi,Mqtt
+ SG_ last_charge_cycle_E_consumed m4 : 32|32@1- (1,0) [0|500000] "kWh"  Hmi,Mqtt
+ SG_ worktime m5 : 32|32@1+ (1,0) [0|0] ""  Hmi,Mqtt
+
+BO_ 512 issue_command: 8 Mqtt
+ SG_ Command : 0|16@1+ (1,0) [0|0] ""  Colonnina
+ SG_ power_rating : 16|16@1+ (1,0) [0|22000] "Watt"  Colonnina
+ SG_ enable_fixed_power : 40|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ enable_rfid : 41|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ enable_load_bal : 42|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ enable_occp : 43|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ enable_wallbox : 44|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ pause_wallbox : 45|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ stop_wallbox : 46|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ Counter : 48|16@1+ (1,0) [0|0] ""  Colonnina
+ SG_ bool_spare_1 : 47|1@1+ (1,0) [0|0] ""  Colonnina
+
+BO_ 513 DSP_response: 8 Colonnina
+ SG_ Re_Counter : 0|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ Response : 16|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M1 : 32|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M2 : 33|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M3 : 34|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M4 : 35|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M5 : 36|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M6 : 37|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M7 : 38|1@1+ (1,0) [0|0] ""  Mqtt
+ SG_ recv_M8 : 39|1@1+ (1,0) [0|0] ""  Mqtt
+
+BO_ 514 Command_ui_id: 8 Mqtt
+ SG_ ui_id_counter : 0|16@1+ (1,0) [0|0] ""  Colonnina
+ SG_ ui_id_part M : 16|16@1+ (1,0) [0|0] ""  Colonnina
+ SG_ number_of_byte m1 : 32|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte3 m2 : 56|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte2 m1 : 40|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte1 m1 : 48|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte0 m1 : 56|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte7 m3 : 56|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte6 m2 : 32|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte5 m2 : 40|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte4 m2 : 48|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte10 m3 : 32|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte9 m3 : 40|8@1+ (1,0) [0|0] ""  Colonnina
+ SG_ idbyte8 m3 : 48|8@1+ (1,0) [0|0] ""  Colonnina
+
+BO_ 515 DSP_response_ui_id: 8 Colonnina
+ SG_ re_counter_ui_id : 0|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_ui_id_part M : 16|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte3 m2 : 56|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte2 m1 : 40|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte1 m1 : 48|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte0 m1 : 56|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte7 m3 : 56|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte6 m2 : 32|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte5 m2 : 40|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte4 m2 : 48|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte10 m3 : 32|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte9 m3 : 40|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_idbyte8 m3 : 48|8@1+ (1,0) [0|0] ""  Mqtt
+ SG_ re_number_of_bytes m1 : 32|8@1+ (1,0) [0|0] ""  Mqtt
+
+BO_ 516 conf_init: 8 Mqtt
+ SG_ multiplexer M : 16|16@1+ (1,0) [0|0] ""  Colonnina
+ SG_ home_power_total m1 : 32|32@1- (1,0) [0|500000] "Watt"  Colonnina
+ SG_ counter_conf : 0|16@1+ (1,0) [0|0] ""  Colonnina
+ SG_ rfid_validity_timeout m4 : 32|32@1+ (1,0) [0|200000] "msec"  Colonnina
+ SG_ meter_power_rating m5 : 32|32@1+ (1,0) [0|100000] "watt"  Colonnina
+ SG_ wallbox_rated_power m2 : 32|32@1+ (1,0) [0|22500] "watt"  Colonnina
+ SG_ phase_is_triphase m6 : 56|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ force_phase m6 : 57|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ has_plug_lockengine m6 : 58|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ force_plug_lockengine m6 : 59|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ has_rfid_reader m6 : 60|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ has_car_powermeter_mid m6 : 61|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ has_domestic_powermeter m6 : 62|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ enable_fixed_power_inhibit_mid m6 : 63|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ board_initial_collaudo m6 : 48|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ charge_paused_at_startup m6 : 49|1@1+ (1,0) [0|0] ""  Colonnina
+ SG_ led_intensity_factor m3 : 32|32@1+ (1,0) [0|0] ""  Colonnina
+
+BO_ 517 DSP_Async: 8 Colonnina
+ SG_ Dsp_async_message : 16|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ dsp_async_counter : 0|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ DSP_wallbox_rated_power : 32|16@1+ (1,0) [0|0] ""  Mqtt
+ SG_ DSP_meter_power_rating : 48|16@1+ (1,0) [0|0] ""  Mqtt
+
+BO_ 255 Eth0_Mac_Address_Message: 6 Mqtt
+ SG_ Eth0_Mac_Address : 0|48@1+ (1,0) [0|0] ""  Hmi
+
+BO_ 254 Wlan0_Mac_Address_Message: 6 Mqtt
+ SG_ Wlan0_Mac_Address : 0|48@1+ (1,0) [0|0] ""  Hmi
+
+
+
+CM_ BO_ 2147483904 "Tensioni su livello alto e basso, del ritorno sul segnale PWM";
+CM_ SG_ 2147483904 V_Pos_Pwm "Tensione di ritorno sul segnale alto PWM";
+CM_ SG_ 2147483904 V_Neg_Pwm "Tensione di ritorno sul segnale basso PWM";
+CM_ SG_ 2147483904 Worst_Alarm_Id "Codice di alarm_id che ha provocato PWM_E, stato di errore con led rossi.";
+CM_ BO_ 2147483905 "Comandi inviati da HMI per debug";
+CM_ SG_ 2147483905 insert_rfid_card "force system to run as with a valid rfid card";
+CM_ SG_ 2147483905 restart "reboot DSP (watchog reset)";
+CM_ SG_ 2147483905 swipe_rfid_card "ask user to swipe new rfid card to be registered into system";
+CM_ SG_ 2147483905 reset_alarms "reset the alarms, restore normal condition";
+CM_ SG_ 2147483905 sn_letter "lettere del SN, da 0x41 = A a 0x5A = Z";
+CM_ SG_ 2147483905 language_set "Variable to set the language set to use in configuration page
+";
+CM_ BO_ 1 "macchine a stati del sistema";
+CM_ BO_ 2 "Valori discreti di pwm voltage";
+CM_ SG_ 2 CMPB "Value for comparator of output PWM 1KHz
+
+0-44960 => scale => 1/44960 x 100 = 0,002224";
+CM_ SG_ 2 flag_has_plug_lockengine "Whether or not the device has the plug with engine";
+CM_ SG_ 2 flag_phase_is_trifase "Whether or not the wallbox is three phase or mono phase";
+CM_ SG_ 2 flag_has_rfid_reader "Whether or not the rfid reader is present";
+CM_ SG_ 2 flag_enable_fixed_pw_inhibit_mid "Whether or not the wallbox run in fixed power mode";
+CM_ SG_ 2 flag_inverter_presence "Whether or not the Inverter is present";
+CM_ SG_ 2 flag_has_started_pwm_fsm "Whether or not the PWM FSM has started";
+CM_ SG_ 2 flag_simplified_pilot_mode "Whether or not simplified pilot control mode is active";
+CM_ SG_ 2 flag_old_board_type "Whether or not wallbox hardware is using old relay FSM";
+CM_ SG_ 2 flag_board_initial_collaudo "Whether or not the board is running in collaudo mode";
+CM_ SG_ 2 flag_has_domestic_powermeter "Whether or not the Domestic powermeter is mounted";
+CM_ SG_ 2 flag_has_car_powermeter_mid "Whether or not the Car powermeter is mounted";
+CM_ BO_ 3 "Gli eventi/allarmi vengono trasmessi in modo asincrono tramite questo messaggio:
+
+Alarm_Id: id evento o allarme
+param: eventuale parametro associato";
+CM_ BO_ 4 "Variabili varie da inviare a HMI:
+
+led color and brightness";
+CM_ SG_ 4 Led_Brightness "Luminosità del led";
+CM_ SG_ 4 Led_Blinking "Blinking status of led:
+  0: not blinking
+  1: blinking";
+CM_ BO_ 6 "Domestic Powermeter variables read by SPI";
+CM_ SG_ 6 Power_Meter_Id "ID powermeter variable Multiplexor
+";
+CM_ SG_ 6 Pm_Voltage "Voltage";
+CM_ SG_ 6 Pm_Voltage_Phase2 "Voltage Fase2";
+CM_ SG_ 6 Pm_Voltage_Phase3 "Voltage Fase3";
+CM_ SG_ 6 Pm_Current "Current";
+CM_ SG_ 6 Pm_Current_Phase2 "Current Fase2";
+CM_ SG_ 6 Pm_Current_Phase3 "Current Fase3";
+CM_ SG_ 6 Pm_Active_Power "Active Power";
+CM_ SG_ 6 Pm_Active_Power_Phase2 "Active Power Fase2";
+CM_ SG_ 6 Pm_Active_Power_Phase3 "Active Power Fase3";
+CM_ SG_ 6 Power_Meter_Id_Owner "flag that set the owner for multiplexed signal (used only by the HMI => board):
+
+  false: board is the owner (the content of multiplexed signal is discarded)
+  true: HMI is the owner";
+CM_ BO_ 7 "Simulation of GPIO";
+CM_ SG_ 7 gpio_pin "pin number from 0 to 63";
+CM_ SG_ 7 gpio_value "value to set for pin: 0, 1";
+CM_ BO_ 9 "All ADC reading as float, multiplexed";
+CM_ SG_ 9 Adc_Id_Owner_Setter "flag that set the owner for multiplexed signal (used only by the HMI => board):
+
+  false: board is the owner (the content of multiplexed signal is discarded)
+  true: HMI is the owner";
+CM_ BO_ 5 "Data exchange to read/write FERAM using CAN<=>SPI";
+CM_ BO_ 8 "Bootloader Kweyword 2000 (UDP) protocol tx";
+CM_ BO_ 11 "Bootloader Kweyword 2000 (UDP) protocol rx";
+CM_ BO_ 10 "Vehicle Powermeter variables read by SPI";
+CM_ BO_ 16 "Max power evaluated by Sun-Charger system";
+CM_ BO_ 13 "Variables that store power information, needed for debug purposes";
+CM_ BO_ 512 "comandi inviati da mqtt";
+CM_ BO_ 255 "These mac addresses provide tester tool a way to address the wallbox and send/receive commands and info to validate wallbox just after production stage.";
+CM_ BO_ 254 "These mac addresses provide tester tool a way to address the wallbox and send/receive commands and info to validate wallbox just after production stage.";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "cyclic","Asynchronous","IfActive","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","noMsgSendType";
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 3600000;
+BA_DEF_ BO_  "BeforePackCallback" STRING ;
+BA_DEF_ BO_  "AfterUnpackCallback" STRING ;
+BA_DEF_ BO_  "OwnerSetterSignalName" STRING ;
+BA_DEF_ SG_  "PersistentPeriodSec" INT 0 360000;
+BA_DEF_ SG_  "PersistentType" ENUM  "NoPersistent","StoreWhenChange","StoreEveryPeriodSec";
+BA_DEF_ SG_  "C2000VarReference" STRING ;
+BA_DEF_ SG_  "C2000Include" STRING ;
+BA_DEF_ SG_  "C2000Factor" FLOAT 0 0;
+BA_DEF_ SG_  "C2000InvFactor" FLOAT 0 0;
+BA_DEF_ SG_  "C2000Offset" INT 0 0;
+BA_DEF_ SG_  "SingleOwnerSetterSignalName" STRING ;
+BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "GenMsgSendType" "cyclic";
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "BeforePackCallback" "";
+BA_DEF_DEF_  "AfterUnpackCallback" "";
+BA_DEF_DEF_  "OwnerSetterSignalName" "";
+BA_DEF_DEF_  "PersistentPeriodSec" 0;
+BA_DEF_DEF_  "PersistentType" "NoPersistent";
+BA_DEF_DEF_  "C2000VarReference" "";
+BA_DEF_DEF_  "C2000Include" "";
+BA_DEF_DEF_  "C2000Factor" 1;
+BA_DEF_DEF_  "C2000InvFactor" 1;
+BA_DEF_DEF_  "C2000Offset" 0;
+BA_DEF_DEF_  "SingleOwnerSetterSignalName" "";
+BA_ "GenMsgSendType" BO_ 2147483904 0;
+BA_ "GenMsgCycleTime" BO_ 2147483904 200;
+BA_ "OwnerSetterSignalName" BO_ 2147483904 "Pwm_Voltage_Id_Owner_Setter";
+BA_ "C2000VarReference" SG_ 2147483904 V_Pos_Pwm "V_pos_pwm";
+BA_ "C2000VarReference" SG_ 2147483904 V_Neg_Pwm "V_neg_pwm";
+BA_ "GenMsgSendType" BO_ 2147483905 2;
+BA_ "AfterUnpackCallback" BO_ 2147483905 "hmi_switch_on";
+BA_ "GenMsgSendType" BO_ 1 1;
+BA_ "C2000VarReference" SG_ 1 leakage_fsm_status "leakage_fsm_status";
+BA_ "C2000VarReference" SG_ 1 pwm_ctrl_status "pwm_ctrl_status";
+BA_ "C2000VarReference" SG_ 1 lock_engine_status_fsm "lock_engine_status_fsm";
+BA_ "C2000VarReference" SG_ 1 relay_status_fsm "relay_status_fsm";
+BA_ "GenMsgCycleTime" BO_ 2 100;
+BA_ "GenMsgSendType" BO_ 2 0;
+BA_ "BeforePackCallback" BO_ 2 "pack_flags_for_hmi";
+BA_ "C2000Include" SG_ 2 CMPB "#include \"F2806x_EPwm.h\"";
+BA_ "C2000VarReference" SG_ 2 CMPB "EPwm2Regs.CMPB";
+BA_ "C2000Factor" SG_ 2 CMPB 449.6;
+BA_ "C2000VarReference" SG_ 2 flag_recharge_enabled "flag_recharge_enabled";
+BA_ "GenMsgSendType" BO_ 3 1;
+BA_ "GenMsgSendType" BO_ 4 1;
+BA_ "C2000VarReference" SG_ 4 Led_Brightness "can_led_brightness";
+BA_ "C2000VarReference" SG_ 4 Led_Color "can_led_color";
+BA_ "C2000VarReference" SG_ 4 Led_Blinking "can_led_blinking";
+BA_ "GenMsgSendType" BO_ 6 0;
+BA_ "GenMsgCycleTime" BO_ 6 200;
+BA_ "OwnerSetterSignalName" BO_ 6 "Power_Meter_Id_Owner";
+BA_ "BeforePackCallback" BO_ 6 "can_disable_send_powermeterdata_while_invalid_data";
+BA_ "C2000VarReference" SG_ 6 Pm_Voltage "powermeter_data[PM_VOLTAGE].value";
+BA_ "C2000Include" SG_ 6 Pm_Voltage "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Voltage_Phase2 "powermeter_data[PM_VOLTAGE_PHASE2].value";
+BA_ "C2000Include" SG_ 6 Pm_Voltage_Phase2 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Voltage_Phase3 "powermeter_data[PM_VOLTAGE_PHASE3].value";
+BA_ "C2000Include" SG_ 6 Pm_Voltage_Phase3 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Current "powermeter_data[PM_CURRENT].value";
+BA_ "C2000Include" SG_ 6 Pm_Current "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Current_Phase2 "powermeter_data[PM_CURRENT_PHASE2].value";
+BA_ "C2000Include" SG_ 6 Pm_Current_Phase2 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Current_Phase3 "powermeter_data[PM_CURRENT_PHASE3].value";
+BA_ "C2000Include" SG_ 6 Pm_Current_Phase3 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Active_Power "powermeter_data[PM_ACTIVE_POWER].value";
+BA_ "C2000Include" SG_ 6 Pm_Active_Power "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Active_Power_Phase2 "powermeter_data[PM_ACTIVE_POWER_PHASE2].value";
+BA_ "C2000Include" SG_ 6 Pm_Active_Power_Phase2 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 6 Pm_Active_Power_Phase3 "powermeter_data[PM_ACTIVE_POWER_PHASE3].value";
+BA_ "C2000Include" SG_ 6 Pm_Active_Power_Phase3 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "GenMsgSendType" BO_ 7 1;
+BA_ "BeforePackCallback" BO_ 7 "gpio_before_pack";
+BA_ "AfterUnpackCallback" BO_ 7 "gpio_after_unpack";
+BA_ "GenMsgSendType" BO_ 9 0;
+BA_ "GenMsgCycleTime" BO_ 9 100;
+BA_ "OwnerSetterSignalName" BO_ 9 "Adc_Id_Owner_Setter";
+BA_ "C2000Include" SG_ 9 mains_rd_dsp "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 mains_rd_dsp "adc_rms_read.byname.mains_rd_dsp";
+BA_ "C2000Include" SG_ 9 cable_capacity "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 cable_capacity "adc_read.byname.cable_capacity";
+BA_ "C2000Include" SG_ 9 v12_psu_sns "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 v12_psu_sns "adc_read.byname.v12_psu_sns";
+BA_ "C2000Include" SG_ 9 lock_isense "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 lock_isense "adc_read.byname.lock_isense";
+BA_ "C2000Include" SG_ 9 vnegpwm "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 vnegpwm "adc_read.byname.vnegpwm";
+BA_ "C2000Include" SG_ 9 vpospwm "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 vpospwm "adc_read.byname.vpospwm";
+BA_ "C2000VarReference" SG_ 9 out_acs_dsp "adc_rms_read.byname.out_acs_dsp";
+BA_ "C2000Include" SG_ 9 out_acs_dsp "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000Include" SG_ 9 temp_an_1 "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 temp_an_1 "adc_read.byname.temp_an_1";
+BA_ "C2000Include" SG_ 9 out_acs_dsp_t "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 out_acs_dsp_t "adc_rms_read.byname.out_acs_dsp_t";
+BA_ "C2000Include" SG_ 9 out_acs_dsp_s "#include \"drv/adcdrv/adcdrv.h\"";
+BA_ "C2000VarReference" SG_ 9 out_acs_dsp_s "adc_rms_read.byname.out_acs_dsp_s";
+BA_ "C2000VarReference" SG_ 9 wallboxPower "powercandata.power";
+BA_ "C2000Include" SG_ 9 wallboxPower "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 9 wallboxCurrentR "powercandata.currentR";
+BA_ "C2000Include" SG_ 9 wallboxCurrentR "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 9 wallboxCurrentS "powercandata.currentS";
+BA_ "C2000Include" SG_ 9 wallboxCurrentS "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 9 wallboxCurrentT "powercandata.currentT";
+BA_ "C2000Include" SG_ 9 wallboxCurrentT "#include \"bsw/main/task.h\"";
+BA_ "AfterUnpackCallback" BO_ 5 "feram_candata_received";
+BA_ "AfterUnpackCallback" BO_ 8 "kwp2000_light_manager";
+BA_ "GenMsgSendType" BO_ 10 0;
+BA_ "GenMsgCycleTime" BO_ 10 200;
+BA_ "OwnerSetterSignalName" BO_ 10 "Power_Meter_Id_2_Owner";
+BA_ "BeforePackCallback" BO_ 10 "can_disable_send_powermeterdata_while_invalid_data_2";
+BA_ "C2000VarReference" SG_ 10 Pm2_Voltage "powermeter_data[PM2_VOLTAGE].value";
+BA_ "C2000Include" SG_ 10 Pm2_Voltage "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Voltage_Phase2 "powermeter_data[PM2_VOLTAGE_PHASE2].value";
+BA_ "C2000Include" SG_ 10 Pm2_Voltage_Phase2 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Voltage_Phase3 "powermeter_data[PM2_VOLTAGE_PHASE3].value";
+BA_ "C2000Include" SG_ 10 Pm2_Voltage_Phase3 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Current "powermeter_data[PM2_CURRENT].value";
+BA_ "C2000Include" SG_ 10 Pm2_Current "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Current_Phase2 "powermeter_data[PM2_CURRENT_PHASE2].value";
+BA_ "C2000Include" SG_ 10 Pm2_Current_Phase2 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Current_Phase3 "powermeter_data[PM2_CURRENT_PHASE3].value";
+BA_ "C2000Include" SG_ 10 Pm2_Current_Phase3 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Active_Power "powermeter_data[PM2_ACTIVE_POWER].value";
+BA_ "C2000Include" SG_ 10 Pm2_Active_Power "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Active_Power_Phase2 "powermeter_data[PM2_ACTIVE_POWER_PHASE2].value";
+BA_ "C2000Include" SG_ 10 Pm2_Active_Power_Phase2 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "C2000VarReference" SG_ 10 Pm2_Active_Power_Phase3 "powermeter_data[PM2_ACTIVE_POWER_PHASE3].value";
+BA_ "C2000Include" SG_ 10 Pm2_Active_Power_Phase3 "#include \"drv/scidrv/powermeter.h\"";
+BA_ "AfterUnpackCallback" BO_ 12 "can_test_set_led_color";
+BA_ "GenMsgCycleTime" BO_ 13 200;
+BA_ "OwnerSetterSignalName" BO_ 13 "Power_Debug_Id_Owner";
+BA_ "C2000VarReference" SG_ 13 last_charge_cycle_E_consumed "last_charge_cycle_energy_consumed";
+BA_ "C2000Include" SG_ 13 last_charge_cycle_E_consumed "";
+BA_ "PersistentType" SG_ 13 last_charge_cycle_E_consumed 0;
+BA_ "GenMsgSendType" BO_ 512 2;
+BA_ "GenMsgSendType" BO_ 513 1;
+BA_ "C2000Include" SG_ 513 Re_Counter "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 Re_Counter "can_respo_data.counter";
+BA_ "C2000VarReference" SG_ 513 Response "can_respo_data.responce";
+BA_ "C2000Include" SG_ 513 Response "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M1 "can_respo_data.multiplex.recv_M1";
+BA_ "C2000Include" SG_ 513 recv_M1 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M2 "can_respo_data.multiplex.recv_M2";
+BA_ "C2000Include" SG_ 513 recv_M2 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M3 "can_respo_data.multiplex.recv_M3";
+BA_ "C2000Include" SG_ 513 recv_M3 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M4 "can_respo_data.multiplex.recv_M4";
+BA_ "C2000Include" SG_ 513 recv_M4 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M5 "can_respo_data.multiplex.recv_M5";
+BA_ "C2000Include" SG_ 513 recv_M5 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M6 "can_respo_data.multiplex.recv_M6";
+BA_ "C2000Include" SG_ 513 recv_M6 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M7 "can_respo_data.multiplex.recv_M7";
+BA_ "C2000Include" SG_ 513 recv_M7 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 513 recv_M8 "can_respo_data.multiplex.recv_M8";
+BA_ "C2000Include" SG_ 513 recv_M8 "#include \"bsw/main/task.h\"";
+BA_ "GenMsgSendType" BO_ 515 1;
+BA_ "C2000VarReference" SG_ 515 re_counter_ui_id "";
+BA_ "C2000Include" SG_ 515 re_counter_ui_id "";
+BA_ "C2000Include" SG_ 515 re_ui_id_part "";
+BA_ "C2000VarReference" SG_ 515 re_ui_id_part "";
+BA_ "C2000Include" SG_ 515 re_idbyte3 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte3 "can_send_uid.send_UID.uidbyte[3]";
+BA_ "C2000Include" SG_ 515 re_idbyte2 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte2 "can_send_uid.send_UID.uidbyte[2]";
+BA_ "C2000Include" SG_ 515 re_idbyte1 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte1 "can_send_uid.send_UID.uidbyte[1]";
+BA_ "C2000Include" SG_ 515 re_idbyte0 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte0 "can_send_uid.send_UID.uidbyte[0]";
+BA_ "C2000Include" SG_ 515 re_idbyte7 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte7 "can_send_uid.send_UID.uidbyte[7]";
+BA_ "C2000Include" SG_ 515 re_idbyte6 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte6 "can_send_uid.send_UID.uidbyte[6]";
+BA_ "C2000Include" SG_ 515 re_idbyte5 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte5 "can_send_uid.send_UID.uidbyte[5]";
+BA_ "C2000Include" SG_ 515 re_idbyte4 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte4 "can_send_uid.send_UID.uidbyte[4]";
+BA_ "C2000Include" SG_ 515 re_idbyte10 "#include \"bsw/main/task.h\"";
+BA_ "C2000Include" SG_ 515 re_idbyte9 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte9 "can_send_uid.send_UID.uidbyte[9]";
+BA_ "C2000Include" SG_ 515 re_idbyte8 "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_idbyte8 "can_send_uid.send_UID.uidbyte[8]";
+BA_ "C2000Include" SG_ 515 re_number_of_bytes "#include \"bsw/main/task.h\"";
+BA_ "C2000VarReference" SG_ 515 re_number_of_bytes "can_send_uid.send_UID.size";
+BA_ "GenMsgSendType" BO_ 517 1;
+VAL_ 2147483904 Worst_Alarm_Id 0 "INFO_NONE2" 1 "INFO_BEGIN_MAIN_LOOP2" 2 "INFO_CHANGE_PWM_STATE2" 3 "INFO_CHANGE_RELAY_STATUS2" 4 "INFO_CHANGE_LOCK_STATUS2" 5 "INFO_CHANGE_LEAKAGE_STATUS2" 6 "WARNING_VEHICLE_DONTSTOPCHARGE_AFTERSTOP2" 7 "ERROR_ASSERT2" 8 "ERROR_OVERCURRENT2" 9 "ERROR_SPI2" 10 "ERROR_I2C2" 11 "ERROR_LOCK_ENGINE2" 12 "ERROR_MODBUS2" 13 "ERROR_CANBUS2" 14 "ERROR_IDLETIME_LOW2" 15 "ERROR_IDLETIME_LOST2" 16 "ERROR_WRONG_SW2" 17 "ERROR_LEAKAGE2" 18 "ERROR_VEHICLE_CHARGING2" 19 "INFO_TEST_LEAKAGE_OK2" 20 "INFO_RFID_CARD_INSERTED2" 21 "INFO_USERSTOP_PRESSED2" 22 "ERROR_OVER_TEMPERATURE2" 23 "ERROR_OVER_VOLTAGE2" 24 "ERROR_UNDER_VOLTAGE2" 25 "ERROR_SHORT_CIRCUIT2" 26 "ERROR_REQ_VENTILATED_D_STATE2" 27 "ERROR_RELAY2" 28 "INFO_RESET_FACTORY_DEFAULT2" 29 "ERROR_RFID2" 30 "ERROR_CAPACITY_CABLE_MISMATCH2" 31 "ERROR_PM_VEHICLE_NOT_PRESENT2" 32 "ERROR_PM_DOMESTIC_NOT_PRESENT2" 33 "ERROR_POWER_IS_DOWN2" 34 "ERROR_PWM_VOLTAGE_WRONG_STATE2" ;
+VAL_ 1 leakage_fsm_status 0 "FSM_LEAKAGE_IDLE" 1 "FSM_LEAKAGE_START_TEST" 2 "FSM_LEAKAGE_WAIT_FOR_M1" 3 "FSM_LEAKAGE_WAIT_FOR_M2" 4 "FSM_LEAKAGE_WAIT_FINISH" 5 "FSM_LEAKAGE_ERROR" ;
+VAL_ 1 pwm_ctrl_status -1 "PWM_INVALID" 0 "PWM_IDLE" 1 "PWM_A1_SWIPING_RFID_CARD" 2 "PWM_A1_WAIT_RFID_CARD" 3 "PWM_A1_RESETTING_FACTORY_DEFAULT" 4 "PWM_A1" 5 "PWM_A2" 6 "PWM_B1" 7 "PWM_B2" 8 "PWM_C1" 9 "PWM_C2" 10 "PWM_D1" 11 "PWM_D2" 12 "PWM_E" 13 "PWM_F" ;
+VAL_ 1 lock_engine_status_fsm 0 "FSM_LOCK_ENGINE_IDLE" 1 "FSM_LOCK_ENGINE_CLOSING" 2 "FSM_LOCK_ENGINE_OPENING" 3 "FSM_LOCK_ENGINE_SAFE_OPENING" 4 "FSM_LOCK_ENGINE_OPENED" 5 "FSM_LOCK_ENGINE_CLOSED" 6 "FSM_LOCK_ENGINE_ERROR" ;
+VAL_ 1 relay_status_fsm 0 "FSM_RELAY_IDLE" 1 "FSM_RELAY_CLOSING_MAIN" 2 "FSM_RELAY_OPENING_MAIN" 3 "FSM_RELAY_CLOSING_SECONDARY" 4 "FSM_RELAY_OPENING_SECONDARY" 5 "FSM_RELAY_OPENED" 6 "FSM_RELAY_CLOSED" 7 "FSM_RELAY_ERROR" ;
+VAL_ 3 Alarm_Id 0 "INFO_NONE" 1 "INFO_BEGIN_MAIN_LOOP" 2 "INFO_CHANGE_PWM_STATE" 3 "INFO_CHANGE_RELAY_STATUS" 4 "INFO_CHANGE_LOCK_STATUS" 5 "INFO_CHANGE_LEAKAGE_STATUS" 6 "WARNING_VEHICLE_DONTSTOPCHARGE_AFTERSTOP" 7 "ERROR_ASSERT" 8 "ERROR_OVERCURRENT" 9 "ERROR_SPI" 10 "ERROR_I2C" 11 "ERROR_LOCK_ENGINE" 12 "ERROR_MODBUS" 13 "ERROR_CANBUS" 14 "ERROR_IDLETIME_LOW" 15 "ERROR_IDLETIME_LOST" 16 "ERROR_WRONG_SW" 17 "ERROR_LEAKAGE" 18 "ERROR_VEHICLE_CHARGING" 19 "INFO_TEST_LEAKAGE_OK" 20 "INFO_RFID_CARD_INSERTED" 21 "INFO_USERSTOP_PRESSED" 22 "ERROR_OVER_TEMPERATURE" 23 "ERROR_OVER_VOLTAGE" 24 "ERROR_UNDER_VOLTAGE" 25 "ERROR_SHORT_CIRCUIT" 26 "ERROR_REQ_VENTILATED_D_STATE" 27 "ERROR_RELAY" 28 "INFO_RESET_FACTORY_DEFAULT" 29 "ERROR_RFID" 30 "ERROR_CAPACITY_CABLE_MISMATCH" 31 "ERROR_PM_VEHICLE_NOT_PRESENT" 32 "ERROR_PM_DOMESTIC_NOT_PRESENT" 33 "ERROR_POWER_IS_DOWN" 34 "ERROR_PWM_VOLTAGE_WRONG_STATE" 35 "ERROR_INVALID_TRANSITION" ;
+VAL_ 4 Led_Color 0 "LED_BLUE" 1 "LED_GREEN" 2 "LED_YELLOW" 3 "LED_RED" 4 "LED_WHITE" 5 "LED_ORANGE" 6 "LED_CYAN" 7 "LED_PINK" 8 "LED_PURPLE" 9 "LED_LIGHTBLUE" 10 "LED_MAGENTA" 11 "LED_OFF" ;
+VAL_ 6 Power_Meter_Id 0 "PM_VOLTAGE_ID" 1 "PM_CURRENT_ID" 2 "PM_ACTIVE_POWER_ID" 3 "PM2_VOLTAGE_ID" 4 "PM2_CURRENT_ID" 5 "PM2_ACTIVE_POWER_ID" 7 "PM_VOLTAGE_PHASE2_ID" 8 "PM_VOLTAGE_PHASE3_ID" 9 "PM_CURRENT_PHASE2_ID" 10 "PM_CURRENT_PHASE3_ID" 11 "PM_ACTIVE_POWER_PHASE2_ID" 12 "PM_ACTIVE_POWER_PHASE3_ID" 13 "PM2_VOLTAGE_PHASE2_ID" 14 "PM2_VOLTAGE_PHASE3_ID" 15 "PM2_CURRENT_PHASE2_ID" 16 "PM2_CURRENT_PHASE3_ID" 17 "PM2_ACTIVE_POWER_PHASE2_ID" 18 "PM2_ACTIVE_POWER_PHASE3_ID" 6 "PM2_TOTAL_ACTIVE_ENERGY" ;
+VAL_ 7 WallBoxType 1 "MONOPHASE" 2 "TRIPHASE" ;
+VAL_ 512 Command 0 "NO_ORDER" 1 "ENABLE_WALLBOX" 2 "RESERVE_A_WALLBOX" 3 "CANCEL_RESERVATION" 4 "SET_MAX_POWER" 5 "ADD_AUTHORIZED_USER" 6 "REMOVE_USER" 7 "FIXED_POWER" 8 "ENABLE_RFID" 9 "EN_LOAD_BAL" 10 "EN_OCCP" 11 "EN_MODBUS" 12 "INFO_REQUEST" 13 "RESET_ALLARM" 14 "SWIPE_RFID" 15 "REMOVE_ALL_IDs" 16 "CHECK_EMPTY_SPACE" 17 "DEBUG_LOGIN_RFID" 18 "COMMAND_START" 19 "COMMAND_RESTART" 20 "CONFIG" 21 "RESET_FACTORY_DEFAULT" ;
+VAL_ 513 Response 0 "RESPONSE_MESSAGE_OK" 1 "RESPONSE_MESSAGE_TODO" 2 "RESPONSE_MESSAGE_FAILED" 3 "RESPONSE_MESSAGE_PROTOCOL_ERROR" 4 "RESPONSE_MESSAGE_NOT_APPLICABLE" 5 "RESPONSE_WARNING" 6 "RESPONCE_TIMEOUT" 7 "RESPONCE_MESSAGE_LOST" 8 "RESPONCE_COUNTER_NOT_OK" ;
+VAL_ 517 Dsp_async_message 0 "NO_MESSAGE" 1 "DSP_MESSAGE_TELEMETRY" 2 "DSP_MESSAGE_COMMAND" 3 "DSP_MESSAGE_ACK" 4 "DSP_MESSAGE_SYSTEM_INFO" 5 "DSP_MESSAGE_RESPONSE" 6 "DSP_MESSAGE_JUST_SWIPED_RFID_CODE" 10 "DSP_MESSAGE_EVENT" 11 "DSP_INFO" 12 "DSP_ACTIVE_USER" 13 "DSP_INFO_BEGIN_MAIN_LOOP" 14 "DSP_LOGGED_USER" ;
+SIG_VALTYPE_ 2147483904 V_Pos_Pwm : 1;
+SIG_VALTYPE_ 2147483904 V_Neg_Pwm : 1;
+SIG_VALTYPE_ 4 Led_Brightness : 1;
+SIG_VALTYPE_ 6 Pm_Voltage : 1;
+SIG_VALTYPE_ 6 Pm_Voltage_Phase2 : 1;
+SIG_VALTYPE_ 6 Pm_Voltage_Phase3 : 1;
+SIG_VALTYPE_ 6 Pm_Current : 1;
+SIG_VALTYPE_ 6 Pm_Current_Phase2 : 1;
+SIG_VALTYPE_ 6 Pm_Current_Phase3 : 1;
+SIG_VALTYPE_ 6 Pm_Active_Power : 1;
+SIG_VALTYPE_ 6 Pm_Active_Power_Phase2 : 1;
+SIG_VALTYPE_ 6 Pm_Active_Power_Phase3 : 1;
+SIG_VALTYPE_ 9 mains_rd_dsp : 1;
+SIG_VALTYPE_ 9 cable_capacity : 1;
+SIG_VALTYPE_ 9 v12_psu_sns : 1;
+SIG_VALTYPE_ 9 lock_isense : 1;
+SIG_VALTYPE_ 9 vnegpwm : 1;
+SIG_VALTYPE_ 9 vpospwm : 1;
+SIG_VALTYPE_ 9 out_acs_dsp : 1;
+SIG_VALTYPE_ 9 temp_an_1 : 1;
+SIG_VALTYPE_ 9 out_acs_dsp_t : 1;
+SIG_VALTYPE_ 9 out_acs_dsp_s : 1;
+SIG_VALTYPE_ 9 wallboxPower : 1;
+SIG_VALTYPE_ 9 wallboxCurrentR : 1;
+SIG_VALTYPE_ 9 wallboxCurrentS : 1;
+SIG_VALTYPE_ 9 wallboxCurrentT : 1;
+SIG_VALTYPE_ 10 Pm2_Voltage : 1;
+SIG_VALTYPE_ 10 Pm2_Voltage_Phase2 : 1;
+SIG_VALTYPE_ 10 Pm2_Voltage_Phase3 : 1;
+SIG_VALTYPE_ 10 Pm2_Current : 1;
+SIG_VALTYPE_ 10 Pm2_Current_Phase2 : 1;
+SIG_VALTYPE_ 10 Pm2_Current_Phase3 : 1;
+SIG_VALTYPE_ 10 Pm2_Active_Power : 1;
+SIG_VALTYPE_ 10 Pm2_Active_Power_Phase2 : 1;
+SIG_VALTYPE_ 10 Pm2_Active_Power_Phase3 : 1;
+SIG_VALTYPE_ 13 power_calculated_rpm : 1;
+SIG_VALTYPE_ 13 real_rated_power : 1;
+SIG_VALTYPE_ 13 power_domestic : 1;
+SIG_VALTYPE_ 13 available_current : 1;
+SIG_VALTYPE_ 13 last_charge_cycle_E_consumed : 1;
+SIG_VALTYPE_ 516 home_power_total : 1;
+

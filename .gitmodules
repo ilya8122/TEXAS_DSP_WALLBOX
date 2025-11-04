@@ -1,0 +1,6 @@
+[submodule "sources/device/driverlib"]
+	path = sources/device/driverlib
+	url = git@gitlab.rgm5.it:generic/driverlib.git
+[submodule "sources/bsw/dsp_bootloader_component"]
+	path = sources/bsw/dsp_bootloader_component
+	url = git@gitlab.rgm5.it:generic/dsp_bootloader_component.git

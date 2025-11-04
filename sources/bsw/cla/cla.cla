@@ -1,0 +1,58 @@
+#include <stdint.h>
+
+#include "DSP28x_Project.h"
+
+#include "cla_shared.h"
+
+__interrupt void Cla1Task1(void)
+{
+}
+
+__interrupt void Cla1Task2(void)
+{
+    cla_counter = 0U;
+}
+
+__interrupt void Cla1Task3(void)
+{
+}
+
+__interrupt void Cla1Task4(void)
+{
+}
+
+__interrupt void Cla1Task5(void)
+{
+    switch (cla_counter)
+    {
+        case 3U:
+            adc_result_7 = (uint16_t) AdcResult.ADCRESULT7;
+            break;
+
+        case 37U:
+            adc_result_6 = (uint16_t) AdcResult.ADCRESULT6;
+            break;
+    }
+
+    if (cla_counter < 100U)
+    {
+        ++cla_counter;
+    }
+
+    EPwm5Regs.ETCLR.bit.INT = 1U;
+}
+
+__interrupt void Cla1Task6(void)
+{
+}
+
+__interrupt void Cla1Task7(void)
+{
+}
+
+__interrupt void Cla1Task8(void)
+{
+    cla_counter = 0L;
+    adc_result_6 = 0U;
+    adc_result_7 = 0U;
+}

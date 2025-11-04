@@ -1,0 +1,15 @@
+/workspace
+/FLASH
+/Debug
+/.settings
+/.launches
+/doxy
+~*.xlsx
+/Release/
+/.metadata/
+/.jxbrowser-data/
+*.bak
+/RemoteSystemsTempFiles/
+/targetConfigs/
+/EVALUATION_BOARD/
+/DEBUG_EVALUATION_BOARD/

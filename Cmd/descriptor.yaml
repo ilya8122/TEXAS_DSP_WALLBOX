@@ -1,0 +1,28 @@
+# overwrite of constant value into coff binary file produced by CCS
+# this file MUST be ignored by GIT 
+
+# lista di modifiche da apportare al software nel segmento indicato
+# compilato da CCS in versione COFF
+# le modifiche risiedono su segmento secondario e fanno sempre
+# riferimento ad un segmento master.
+
+hwId: "0.0"
+minLoaderVers: "1.0"
+
+# dataoverride:
+#   cla_prog_descr:
+#      - master_version: "emdv18.18-*"
+#        description: "aumento la potenza per provare inverter"
+#        section_version: "2.8"
+#   
+#   cla_math_descr:
+#      - master_version: "emdv18.18-*"
+#        description: "variazioni a cla_math_descr"
+#        section_version: "4.9"
+#   
+#   calib_flash_descr:
+#      - master_version: "emdv18.18-*"
+#        description: "variazioni a calib_flash_descr"
+#        section_version: "5.2"
+
+   
